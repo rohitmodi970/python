@@ -1,0 +1,8 @@
+a=int(input("Enter 1st number : "))
+b=int(input("Enter 2nd number : "))
+print("The value of ",a,"+",b,"is ",a+b)
+print("The  value of ",a,"-",b ,"is ",a-b)
+print("The  value of ",a,"*",b ,"is ",a*b)
+print("the  value of ",a,"/",b ,"is ",a/b)
+print("The  value of ",a,"%",b ,"is  ",a%b)
+print("The value of ",a,"**",b ,"is  ",a**b)
